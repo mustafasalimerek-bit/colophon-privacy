@@ -12,6 +12,8 @@
   main { max-width:680px; margin:0 auto; padding:64px 24px 96px; }
   h1 { font-size:2.1rem; font-weight:600; letter-spacing:-0.4px; }
   .updated { color:var(--muted); font-size:0.95rem; margin-top:6px; margin-bottom:28px; }
+  .langs { color:var(--muted); font-size:0.95rem; margin:-14px 0 24px; }
+  .langs a { white-space:nowrap; }
   h2 { font-size:1.25rem; font-weight:600; color:var(--rubric); margin:34px 0 10px; }
   p { margin:12px 0; }
   ul { margin:8px 0 12px 22px; }
@@ -31,7 +33,8 @@
 <body>
 <main>
   <h1>Colophon — Privacy Policy</h1>
-  <p class="updated">Last updated: 2026-11-18 (version 1.5.2)</p>
+  <p class="updated">Last updated: 2026-11-22</p>
+  <p class="langs" lang="en"><span aria-current="true">English</span> · <a href="es/" hreflang="es" lang="es">Español</a> · <a href="pt/" hreflang="pt" lang="pt">Português</a></p>
 
   <p class="lede">Colophon is a private study Bible. This policy explains, plainly,
   what the app does with your information. The short version: <strong>your reading, notes
@@ -39,7 +42,8 @@
   an account.</strong> Two optional parts of Colophon use Erek Studio’s server: Sunday
   Worship (Colophon Pro) downloads each week’s service from it — the same text for everyone,
   with no sign-in — and Fellowship, the optional Prayer Wall and chat, needs sign-in and keeps
-  what you share there on Erek Studio’s chat server. Both are described below. Colophon shows
+  what you share there on Erek Studio’s chat server. Both are described below. Fellowship is offered in English, Spanish and Portuguese, and this
+  policy is also published in Spanish and Portuguese. Colophon shows
   no ads and links no advertising or analytics SDK of any kind. On iOS it does ask once for tracking permission;
   the section below explains why, and why your answer changes nothing.</p>
 
@@ -124,8 +128,9 @@
 
   <h2>Fellowship (optional)</h2>
   <p>Fellowship is an optional community inside Colophon: a Prayer Wall, where members post
-  prayer requests and pray for one another, a Fellowship chat room, and private messages
-  between people who share that room. Only Colophon users can join, and a Fellowship account
+  prayer requests and pray for one another, a Fellowship chat room in each of English,
+  Spanish and Portuguese, and private messages between people who share a room. Only
+  Colophon users can join, and a Fellowship account
   is separate from any chat account in Erek Studio’s games. Fellowship is for adults (18 and
   over). Nothing in it is needed to read the Bible, keep notes or use Colophon Pro, and
   nothing below applies unless you sign in to it. It works the same way on iPhone, iPad and
@@ -139,8 +144,24 @@
     <li><strong>Your profile:</strong> your nickname, your birth year (to keep Fellowship for
     adults), the emoji you pick as your avatar, and an optional display name and “About you”
     line. Fellowship has no profile photos, and it never asks for your country or city.</li>
-    <li><strong>What you share:</strong> prayer requests, comments, messages in the Fellowship
-    room, private messages, and your “I prayed” taps.</li>
+    <li><strong>Your age check:</strong> when you open Fellowship on iPhone or iPad (iOS 26 and
+    later), Colophon asks your app store whether you are an adult, through Apple’s Declared
+    Age Range. The store may first ask you whether to share an age range. (Colophon on Android
+    does not ask Google Play for this yet.) Only the outcome leaves your device (adult, under
+    18, unknown, declined, unavailable or error), with the kind of age declaration the store
+    reports, whether the store says age rules apply to you, and the country of your store and
+    device. The server keeps the latest outcome and a record of when each distinct store answer
+    first arrived, for as long as your Fellowship account exists, and deletes them with it. The
+    store’s age range itself stays on your device. We use the outcome only to keep Fellowship
+    for adults and to meet the law (in Brazil, Lei 15.211/2025, the “ECA Digital”); never for
+    advertising, analytics or profiling.</li>
+    <li><strong>What you share:</strong> prayer requests (each with the language it is written
+    in, so that the Prayer Wall can show it in the right one), comments, messages in the
+    Fellowship rooms, private messages, and your “I prayed” taps.</li>
+    <li><strong>Your consents:</strong> when you join, Fellowship records which version of the
+    rules and consent texts you agreed to, when, and the language of the screen you saw them
+    in (English, Spanish or Portuguese). If you withdraw your consent, the record is marked as
+    withdrawn. The record stays while your account exists and is deleted with it.</li>
     <li><strong>Safety records:</strong> reports you make or that are made about you, the people
     you block, and the outcome of any moderation.</li>
     <li><strong>A push token,</strong> if you allow notifications, so the server can tell your
@@ -160,7 +181,7 @@
   </ul>
   <p><strong>Why:</strong> to run Fellowship — to sign you in, show what you share to the
   members you share it with, deliver notifications, verify Chat+, apply the community rules
-  and the age limit, and keep the community safe.</p>
+  and the age limit, keep a record of what you agreed to, and keep the community safe.</p>
   <p><strong>Who processes it for us:</strong></p>
   <ul>
     <li><strong>Cloudflare</strong> hosts Erek Studio’s chat server and its database.</li>
@@ -168,8 +189,10 @@
     prayer requests, comments and messages is checked by Anthropic’s AI for contact details,
     scams, harassment and signs of crisis, and in prayer requests and their comments the full
     names and specific places of other people are replaced with general words (“my sister”)
-    before they are shown. Fellowship asks for your consent to this check before you can
-    join.</li>
+    before they are shown. When a person on our side reviews a report about a post written in
+    Spanish or Portuguese, Anthropic’s AI also translates it into English for that reviewer;
+    the translation is shown labelled as a machine translation and is not stored. Fellowship
+    asks for your consent to this check before you can join.</li>
     <li><strong>Apple and Google</strong> provide sign-in, purchases and the delivery of push
     notifications, under their own privacy policies: on iPhone and iPad, Sign in with Apple,
     the App Store and Apple’s push service; on Android, Sign in with Google, Google Play and
@@ -180,8 +203,13 @@
   can reveal your religious beliefs, and a prayer request may say something about your health
   or someone else’s. What you share is your choice. It is processed only to run Fellowship —
   shown to the members you share it with and checked as described above — and never used for
-  advertising or profiling. When you join, Fellowship asks separately for your explicit
-  consent to this processing. Please don’t write full names, addresses or medical details;
+  advertising or profiling. When you join, Fellowship asks for your consent in three separate
+  boxes: to the Terms of Use and community rules; to the AI check by Anthropic; and,
+  explicitly, to the processing of any faith or health details you choose to share, which
+  includes the AI check in the United States. You can withdraw your consent at any time in
+  Fellowship’s settings (“Withdraw my consent”): until you agree again you can’t post,
+  comment or send messages, and your account stays unless you delete it. Withdrawing doesn’t
+  affect what was done before. Please don’t write full names, addresses or medical details;
   the composer reminds you.</p>
   <p><strong>How long it is kept:</strong></p>
   <ul>
@@ -194,7 +222,8 @@
     around it is kept for safety review for up to 365 days, then deleted. A report’s copy of a
     prayer request or comment is deleted with the request, after 30 days.</li>
     <li><strong>Your account:</strong> you can delete it at any time in Fellowship’s settings, and
-    the deletion is immediate: your profile, sign-in and push tokens are deleted, the text of
+    the deletion is immediate: your profile, sign-in, push tokens, consent record and age-check
+    records are deleted, the text of
     your messages, prayer requests and comments is removed at once (with the comments and
     “I prayed” taps under your requests, and any report copies of them), and your conversations
     close. Other report copies follow the 365-day rule above, and a ban or age block stays
@@ -227,15 +256,47 @@
 
   <h2>Children</h2>
   <p>Colophon is not directed at children. Its Bible and study tools collect no data from
-  anyone, including children; Sunday Worship’s weekly download is described above. Fellowship is for adults: it asks for your birth year and is
-  closed to anyone under 18. There is no advertising and no profiling of any kind.</p>
+  anyone, including children; Sunday Worship’s weekly download is described above. Fellowship
+  is for adults: it asks for your birth year, on iPhone and iPad (iOS 26 and later) it also
+  asks your app store whether you are an adult, and it is closed to anyone under 18. There is
+  no advertising and no profiling of any kind.</p>
+
+  <h2>Your rights</h2>
+  <p>Mustafa Salim Erek, an individual who publishes Colophon as Erek Studio (not a company),
+  decides how Fellowship’s data is used: under the GDPR he is the controller, and under
+  Brazil’s LGPD the <em>controlador</em>. There is no data protection officer; the address
+  below is the channel for every request.</p>
+  <p>Wherever you live, you can ask what Fellowship holds about you, ask us to correct or
+  delete it — in the app, or by email — and withdraw your consent at any time. If you are in
+  the European Economic Area or the United Kingdom, the GDPR also gives you the rights of
+  access, rectification, erasure, restriction, portability and objection, and the right to
+  complain to your data protection authority. If you are in Brazil, the LGPD (art. 18) gives
+  you confirmation and access, correction, anonymisation, blocking or deletion, portability,
+  information about who your data is shared with, information about what happens if you
+  refuse consent, and withdrawal of consent, and the right to petition the ANPD, Brazil’s
+  data protection authority. If the law where you live gives you other rights, write to us
+  too. We reply within 15 days and complete a deletion within 30.</p>
+  <p><strong>On what basis.</strong> Your profile, what you share and your sign-in are used
+  to give you Fellowship, which you asked to join (GDPR art. 6(1)(b); LGPD art. 7, V). The
+  safety records, reports, moderation and age check are used to keep Fellowship safe and for
+  adults, and to meet legal duties such as Brazil’s ECA Digital (GDPR art. 6(1)(c) and (f);
+  LGPD art. 7, II and IX). Faith or health details that you choose to share are processed
+  only with your explicit consent (GDPR art. 9(2)(a); LGPD art. 11, I), which you can
+  withdraw.</p>
+  <p><strong>Where it goes.</strong> Cloudflare, Apple, Google and Anthropic are companies in
+  the United States. For the AI check, your text goes to Anthropic in the United States on
+  the basis of the explicit consent you give when you join, which names that transfer (GDPR
+  art. 49(1)(a); LGPD art. 33, VIII). The United States may not protect personal data as your
+  country’s law does. If you don’t accept that, don’t tick the box, or withdraw your consent
+  later. Hosting, sign-in, purchases and notifications rest on the safeguards that those
+  providers offer under their own terms.</p>
 
   <h2>Changes</h2>
   <p>If this policy ever changes, the updated version will be posted here with a new
   date.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:mustafasalimerek@gmail.com">mustafasalimerek@gmail.com</a></p>
+  <p>Questions about this policy or your rights: <a href="mailto:mustafasalimerek@gmail.com">mustafasalimerek@gmail.com</a></p>
 
   <footer>
     <nav aria-label="Colophon legal pages"><a href="./" aria-current="page">Privacy Policy</a> · <a href="community.html">Fellowship Community Rules</a> · <a href="fellowship-terms.html">Fellowship Terms of Use</a> · <a href="delete.html">Delete your Fellowship account</a></nav>
