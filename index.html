@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>Colophon — Privacy Policy</h1>
-  <p class="updated">Last updated: 2026-11-23</p>
+  <p class="updated">Last updated: 2026-11-24</p>
   <p class="langs" lang="en"><span aria-current="true">English</span> · <a href="es/" hreflang="es" lang="es">Español</a> · <a href="pt/" hreflang="pt" lang="pt">Português</a></p>
 
   <p class="lede">Colophon is a private study Bible. This policy explains, plainly,
@@ -50,9 +50,8 @@
   notebooks, word study, Confession and the rest of Colophon Pro need no Colophon
   account and no sign-in. We do not receive or store anything you do with them, and we never
   sell your personal information. There is no analytics, no crash reporting, and no advertising SDK in the app.
-  Your Bible reading, your searches, your notes and your highlights are never sent
-  anywhere.</p>
-  <p>Optional narration downloads contact GitHub, and Sunday Worship’s weekly download contacts Erek Studio’s server, as described below. No advertising identifier is read and no advertising consent form is shown. If you choose to use Fellowship, the “Fellowship (optional)” section below says exactly what it keeps, why, and for how long.</p>
+  Colophon does not send your Bible reading, your searches, your notes or your highlights to us or to anyone else. They leave your device only if you export or share them, or if your device’s own backup includes them.</p>
+  <p>Optional narration and Bible downloads contact GitHub, and Sunday Worship’s weekly download contacts Erek Studio’s server, as described below. No advertising identifier is read and no advertising consent form is shown. If you choose to use Fellowship, the “Fellowship (optional)” section below says exactly what it keeps, why, and for how long.</p>
 
   <h2>The iOS tracking prompt</h2>
   <p>On iOS, Colophon asks once for permission to track you. Whatever you answer, nothing
@@ -101,6 +100,9 @@
   <p>Audio downloads (Colophon Pro, optional): For the BSB recording by Barry Hays (CC0), Colophon fetches the book's audio from the public GitHub Releases of mustafasalimerek-bit/colophon-audio (GitHub is owned by Microsoft). As with any download, GitHub can see your device's IP address and which files were requested. Colophon receives nothing about you; GitHub shows us only how many times each file has been downloaded in total.</p>
   <p>Downloaded audio is stored locally, excluded from device backups, and can be deleted per book or in full in Settings → Audio Bible. Playback uses local files. During continuous listening, the next book can download automatically, beginning near the end of the current book. Speech synthesis for KJV and WEB uses installed English voices on your device; it does not send the text to us or to a speech service. Android accepts only voices confirmed to work offline. BSB can also use device speech while narration is unavailable. Adding a new system voice may involve a separate download managed by your operating system.</p>
 
+  <h2>Bible downloads (optional)</h2>
+  <p>In Settings, Colophon can download further Bible editions. Nothing is fetched until you ask to see the Bibles on offer or to check for new versions. Colophon then fetches a signed list of what is on offer, and an edition only after you confirm it, with its licence and credit shown first. Both come from the public GitHub Releases of mustafasalimerek-bit/colophon-packs (GitHub is owned by Microsoft, and may pass the request on to its own file host). As with any download, GitHub can see your device’s IP address and which files were requested. Colophon receives nothing about you; GitHub shows us only how many times each file has been downloaded in total. A downloaded edition is stored on your device, and you can remove it in Settings.</p>
+
   <h2>Sunday Worship (Colophon Pro, optional)</h2>
   <p>Sunday Worship brings an hour of Scripture and prayer each Sunday in twelve parts, five
   minutes apart — in the app and, once you turn it on, as notifications at a start time you
@@ -108,8 +110,7 @@
   <p><strong>What is sent, and to whom.</strong> When you open Sunday Worship, and — while it
   is turned on — when you open Colophon from Thursday each week, Colophon downloads that
   Sunday’s service from Erek Studio’s server, hosted by Cloudflare. Like any download, the
-  server sees your device’s IP address, the date of the Sunday requested, the language of the
-  service (English, Spanish or Portuguese) and the app version. Nothing else is sent: no sign-in, no identifier, nothing you read, note or write. The last
+  server sees your device’s IP address, the date of the Sunday requested and the app version — and, when Colophon is in Spanish or Portuguese, that language (<code>es</code> or <code>pt</code>), so the service comes in it. The language is the one Colophon shows, taken from your device’s language settings; for English none is sent. Nothing else is sent: no sign-in, no identifier, nothing you read, note or write. The last
   few Sundays’ services are kept on your device, so last Sunday’s is there all week; older
   ones are deleted. Without a download, Colophon uses an order of worship that ships inside
   the app.</p>
@@ -137,8 +138,7 @@
     and iPad) or Sign in with Google (on Android) gives us. We do not keep the email address,
     name or picture a sign-in may share: Google’s sign-in token carries them, and the server
     reads only the identifier.</li>
-    <li><strong>Your profile:</strong> your nickname, your birth year (to keep Fellowship for
-    adults), the emoji you pick as your avatar, and an optional display name and “About you”
+    <li><strong>Your profile:</strong> your nickname, your birth year (Fellowship is for adults; the year is what you tell us, and we cannot check it), the emoji you pick as your avatar, and an optional display name and “About you”
     line. Fellowship has no profile photos, and it never asks for your country or city.</li>
     <li><strong>Your age check:</strong> when you open Fellowship on iPhone or iPad (iOS 26 and
     later), Colophon asks your app store whether you are an adult, through Apple’s Declared
@@ -147,9 +147,7 @@
     18, unknown, declined, unavailable or error), with the kind of age declaration the store
     reports, whether the store says age rules apply to you, and the country of your store and
     device. The server keeps the latest outcome and a record of when each distinct store answer
-    first arrived, for as long as your Fellowship account exists, and deletes them with it. The store’s age range itself is never sent. We use the outcome only to keep Fellowship
-    for adults and to meet the law (in Brazil, Lei 15.211/2025, the “ECA Digital”); never for
-    advertising, analytics or profiling.</li>
+    first arrived, for as long as your Fellowship account exists, and deletes them with it. The store’s age range itself is never sent. <strong>How the outcome is used:</strong> if the store says you are under 18, Fellowship is closed to you, wherever you are, until the store says you are an adult. If the store says you are an adult, or gives no answer (you chose not to share, your device or store does not offer it, there was an error, or you use Android, where Colophon does not ask yet), nothing is refused on that basis: Fellowship then relies on the birth year you give, which we cannot check, and an answer that is missing is recorded as missing. Where the law of your country asks for a store answer (we apply this in Brazil, Australia and Singapore), the server notes that none was given; in this version that note does not close Fellowship. The outcome is never used for advertising, analytics or profiling.</li>
     <li><strong>What you share:</strong> prayer requests (each with the language it is written
     in, so that the Prayer Wall can show it in the right one), comments, messages in the
     Fellowship rooms, private messages, and your “I prayed” taps.</li>
@@ -245,8 +243,7 @@
   <p>Colophon is not directed at children. Its Bible and study tools collect no data from
   anyone, including children; Sunday Worship’s weekly download is described above. Fellowship
   is for adults: it asks for your birth year, on iPhone and iPad (iOS 26 and later) it also
-  asks your app store whether you are an adult, and it is closed to anyone under 18. There is
-  no advertising and no profiling of any kind.</p>
+  asks your app store whether you are an adult. It is closed to anyone the store says is under 18, and to anyone who gives a birth year that would make them under 18 (19 in Korea). A birth year is only what you tell us, and where a store gives no answer it is all we have. There is no advertising and no profiling of any kind.</p>
 
   <h2>Your rights</h2>
   <p>Mustafa Salim Erek, an individual who publishes Colophon as Erek Studio (not a company),
@@ -264,7 +261,7 @@
   data protection authority. If the law where you live gives you other rights, write to us
   too. Some of Fellowship’s checks are automatic (AI): if one removes something of yours or closes your access, you can ask for a person to look at it again, by writing to the address below. We reply within 15 days and complete a deletion within 30.</p>
   <p><strong>On what basis.</strong> Your profile, what you share and your sign-in are used
-  to give you Fellowship, which you asked to join (GDPR art. 6(1)(b); LGPD art. 7, V). The safety records, reports, moderation and age check are used to keep Fellowship safe and for adults (GDPR art. 6(1)(f); LGPD art. 7, IX), and, in Brazil, to meet legal duties such as the ECA Digital (LGPD art. 7, II). Faith or health details that you choose to share are processed
+  to give you Fellowship, which you asked to join (GDPR art. 6(1)(b); LGPD art. 7, V). The safety records, reports, moderation and age check are used to keep Fellowship safe and closed to people under 18, as far as we can tell (GDPR art. 6(1)(f); LGPD art. 7, IX), and, in Brazil, to meet legal duties such as the ECA Digital (LGPD art. 7, II). Faith or health details that you choose to share are processed
   only with your explicit consent (GDPR art. 9(2)(a); LGPD art. 11, I), which you can
   withdraw.</p>
   <p><strong>Where it goes.</strong> Cloudflare, Apple, Google and Anthropic are companies in
