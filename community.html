@@ -54,7 +54,7 @@
   it asks for your birth year. No one else sees it, and it can’t be changed later. Because
   only the year is asked, Fellowship opens on 1 January of the year you turn 19, so everyone
   in it who gave their real year is at least 18. We cannot check a birth year. If the year you give is too recent, Fellowship stays closed to that Apple Account or Google account, and deleting the account does not reopen it.</p>
-  <p>On iPhone and iPad (iOS 26 and later), Fellowship also asks your app store whether you are an adult. If the store answers “under 18”, Fellowship stays closed for you, wherever you are. If it answers “adult” or gives no answer, nothing is refused on that basis, and Fellowship relies on the birth year you give. Refusing a person for lack of an answer, where the law of a country asks for one, is not switched on in this version. The <a href="./">privacy policy</a> says what is sent and kept.</p>
+  <p>Opening Fellowship on an iPhone or iPad with iOS 26 or later starts the store age check before sign-in. A store answer of “under 18” blocks access wherever you are. A later adult answer leaves a recorded store-age block in place on that account. With an adult or missing answer and no such record on the account, Fellowship relies on the birth year you give. In this version a missing store answer alone never blocks access. The <a href="./">privacy policy</a> says what is sent and kept.</p>
   <p>Only Colophon readers can join, and a Fellowship account is separate from any chat
   account in Erek Studio’s games. If you think someone in Fellowship is under 18, report them with “Author seems underage”; the account can be suspended while the report is checked.</p>
 
@@ -176,14 +176,10 @@
   or suicide” so that it is looked at.</p>
 
   <h2 id="moderation">How moderation works</h2>
-  <p><strong>Automatic checks.</strong> Every prayer request and comment is checked before
-  anyone else sees it: first by automatic filters (contact details, links, slurs), then by
+  <p><strong>Automatic checks.</strong> Prayer requests with text and comments are checked before anyone else sees them: first by automatic filters (contact details, links, slurs), then by
   AI — Claude, from Anthropic. What clearly breaks these rules isn’t posted, and you’re told
   why. If the check is unsure, or can’t run at that moment, your words wait “in review”,
-  visible only to you, until they are checked again or a person decides. Room messages and
-  private messages pass the same automatic filters before they are sent, and the AI reads
-  each one as it is posted: a message it judges clearly harmful is taken down at once, and
-  one it is unsure about goes to review.</p>
+  visible only to you, until they are checked again or a person decides. An “Unspoken request” with no text can appear immediately because there is nothing to review. Room and private messages go through automatic filters before delivery. Fellowship attempts an AI check after delivering them. If classification fails or gives no usable answer, the message stays visible. Messages the AI identifies as clearly harmful can be removed, and uncertain results can go to a person for review.</p>
   <p><strong>Reports.</strong> We act on reports within 24 hours. Reports go to Erek Studio’s
   review queue, where a person looks at them. So that reports don’t wait, any report still open
   after about 20 hours is reviewed by AI: when what was reported breaks these rules, it is
