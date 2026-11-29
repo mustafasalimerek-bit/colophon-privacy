@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>Colophon — Privacy Policy</h1>
-  <p class="updated">Last updated: 2026-11-26</p>
+  <p class="updated">Last updated: 2026-11-27</p>
   <p class="langs" lang="en"><span aria-current="true">English</span> · <a href="es/" hreflang="es" lang="es">Español</a> · <a href="pt/" hreflang="pt" lang="pt">Português</a> · <a href="fr/" hreflang="fr" lang="fr">Français</a> · <a href="de/" hreflang="de" lang="de">Deutsch</a> · <a href="it/" hreflang="it" lang="it">Italiano</a></p>
 
   <p class="lede">Colophon is a private study Bible. This policy explains, plainly,
@@ -112,6 +112,8 @@
   notifications only when you turn Sunday Worship on, and no push token is created. Your start time is never sent. Your time zone is read from your device’s settings to place the hour
   on your clock; it is never sent, and no location permission is used.</p>
 
+  <p><strong>Reading-plan reminders.</strong> If you turn on a reading-plan reminder, Colophon also asks for notification permission. These are local notifications scheduled on your device; the reminder time is not sent to Erek Studio.</p>
+
   <h2>Word of the Day and local widget storage</h2>
   <p>The optional Word of the Day widget receives a local cache of curated words from the app, in English, Spanish, Portuguese, French, German and Italian. It shows the word in its own language when available; otherwise it shows the English word. Without Pro it receives only the headword (in a translated language, the first line of the word’s translated Word Study card), the language label and the verse reference/identifier. Pro (or Fellowship’s Chat+, while it is active) also supplies the Greek or Hebrew word, its transliteration and the verse text for supported widget sizes: in each translated language, that language’s verse from the Reina-Valera 1909 (Spanish), Bíblia Livre (Portuguese), Louis Segond 1910 (French), Lutherbibel 1912 (German) or Riveduta 1927 (Italian) where it matches verse for verse, otherwise the Berean Standard Bible’s, labelled. The Pro cache also holds the Spanish, Portuguese, French, German and Italian gloss and short definition. It makes no network request for daily content.</p>
   <p>On iOS the app and WidgetKit extension share this cache and a locally generated installation marker through the App Group group.com.erekstudio.colophon. The marker distinguishes this installation from stale widget data; it is not an advertising identifier and is never transmitted. Android stores equivalent widget data locally. Widget links open the app on your device, where purchase access is checked again. The cache is refreshed when you open the app and when purchase ownership changes. This does not introduce any new collection by Colophon.</p>
@@ -140,7 +142,7 @@
     <li><strong>Safety records:</strong> reports you make or that are made about you, the people
     you block, and the outcome of any moderation.</li>
     <li><strong>A push token,</strong> if you allow notifications, so the server can tell your device that someone prayed for your request or wrote to you, and keeps it with the language of your chat so that they are written in it. Fellowship registers a device only after you sign in to it, and only while notifications are allowed for Colophon (on
-    Android one permission covers Sunday Worship and Fellowship). On iPhone and iPad the token
+    Android one permission covers Sunday Worship, reading-plan reminders and Fellowship). On iPhone and iPad the token
     is Apple’s push token for the app. On Android, notifications come through Google’s Firebase
     Cloud Messaging: Firebase gives this installation of Colophon an installation ID, which
     Google confirms with an installation token, and the server keeps the installation ID as
