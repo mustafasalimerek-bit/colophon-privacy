@@ -33,14 +33,14 @@
 <body>
 <main>
   <h1>Colophon — Privacy Policy</h1>
-  <p class="updated">Last updated: 2026-11-27</p>
+  <p class="updated">Last updated: 2026-12-21</p>
   <p class="langs" lang="en"><span aria-current="true">English</span> · <a href="es/" hreflang="es" lang="es">Español</a> · <a href="pt/" hreflang="pt" lang="pt">Português</a> · <a href="fr/" hreflang="fr" lang="fr">Français</a> · <a href="de/" hreflang="de" lang="de">Deutsch</a> · <a href="it/" hreflang="it" lang="it">Italiano</a></p>
 
   <p class="lede">Colophon is a private study Bible. This policy explains, plainly,
   what the app does with your information. The short version: <strong>your reading, notes and highlights are not sent to Erek Studio or anyone else unless you choose to export them, and none of it needs an account; your device’s own backup, if you use one, may include them.</strong> Two optional parts of Colophon use Erek Studio’s server: Sunday
   Worship (Colophon Pro) downloads each week’s service from it — the same text for everyone,
   with no sign-in — and Fellowship, the optional Prayer Wall and chat, needs sign-in and keeps
-  what you share there on Erek Studio’s chat server. Both are described below. Fellowship is offered in English, Spanish and Portuguese, and this
+  what you share there on Erek Studio’s chat server. Colophon also asks that server for today’s prayer topic, with no sign-in and no identifier. All three are described below. Fellowship is offered in English, Spanish and Portuguese, and this
   policy is published in English, Spanish, Portuguese, French, German and Italian. Colophon shows
   no ads and links no advertising or analytics SDK of any kind. On iOS it does ask once for tracking permission;
   the section below explains why, and why your answer changes nothing.</p>
@@ -51,7 +51,7 @@
   account and no sign-in. We do not receive or store anything you do with them, and we never
   sell your personal information. There is no analytics, no crash reporting, and no advertising SDK in the app.
   Colophon does not send your Bible reading, your searches, your notes or your highlights to us or to anyone else. They leave your device only if you export or share them, or if your device’s own backup includes them.</p>
-  <p>Optional narration and Bible downloads contact GitHub, and Sunday Worship’s weekly download contacts Erek Studio’s server, as described below. No advertising identifier is read and no advertising consent form is shown. If you choose to use Fellowship, the “Fellowship (optional)” section below says exactly what it keeps, why, and for how long.</p>
+  <p>Optional narration and Bible downloads contact GitHub, and Sunday Worship’s weekly download and today’s prayer topic contact Erek Studio’s server, as described below. No advertising identifier is read and no advertising consent form is shown. If you choose to use Fellowship, the “Fellowship (optional)” section below says exactly what it keeps, why, and for how long.</p>
 
   <h2>The iOS tracking prompt</h2>
   <p>On iOS, Colophon asks once for permission to track you. Whatever you answer, nothing
@@ -68,7 +68,7 @@
   is collected for tracking or advertising.</p>
 
   <h2>No ads, no tracking</h2>
-  <p>Bible reading in every bundled translation, Scripture search, notes, highlights and bookmarks are free. Colophon Pro features (including Listen, Word Study, lexicon search, cross references, Your Words, original-language Word of the Day details, Sunday Worship, Confession, Backup &amp; Restore, the Study Desk, Notebooks, Study Sheets, Import, backgrounds, and in-app text size) are opened by buying Colophon Pro once; while a Fellowship Chat+ subscription is active, they are open too. Eligible existing readers keep previously retained background and text-size choices. There is no ad-supported tier and no way to watch anything in exchange for a feature.</p>
+  <p>Bible reading in every bundled translation, Scripture search, notes, highlights and bookmarks are free. Colophon Pro features (including Listen, Word Study, lexicon search, cross references, Your Words, original-language Word of the Day details, Sunday Worship, Confession, Backup &amp; Restore, the Study Desk, Notebooks, Study Sheets, Import, backgrounds, and in-app text size) are opened by buying Colophon Pro once; while a Colophon Plus subscription is active, they are open too. Eligible existing readers keep previously retained background and text-size choices. There is no ad-supported tier and no way to watch anything in exchange for a feature.</p>
   <p>Earlier versions of Colophon (1.1) offered a rewarded video, served by Google's AdMob SDK, as a second way into those features. That layer has been removed in full: the SDK, the consent form, the Android advertising-ID permission and the SKAdNetwork declarations are all gone from the app. The iOS permission prompt returned in 1.2.2, for the App Store bookkeeping reason described above and for nothing else — no advertising SDK came back with it. If you are still running 1.1, the previous version of this policy describes what that build did.</p>
 
   <h2>Colophon does not upload your study</h2>
@@ -114,9 +114,16 @@
 
   <p><strong>Reading-plan reminders.</strong> If you turn on a reading-plan reminder, Colophon also asks for notification permission. These are local notifications scheduled on your device; the reminder time is not sent to Erek Studio.</p>
 
+  <h2>Today’s prayer topic</h2>
+  <p>To show today’s prayer topic, Colophon asks Erek Studio’s server for the official Colophon prayer topics. The request carries no sign-in and no account or device identifier. Like any connection, it reaches the server with your device’s IP address; Erek Studio does not store the IP address with the request.</p>
+
   <h2>Word of the Day and local widget storage</h2>
-  <p>The optional Word of the Day widget receives a local cache of curated words from the app, in English, Spanish, Portuguese, French, German and Italian. It shows the word in its own language when available; otherwise it shows the English word. Without Pro it receives only the headword (in a translated language, the first line of the word’s translated Word Study card), the language label and the verse reference/identifier. Pro (or Fellowship’s Chat+, while it is active) also supplies the Greek or Hebrew word, its transliteration and the verse text for supported widget sizes: in each translated language, that language’s verse from the Reina-Valera 1909 (Spanish), Bíblia Livre (Portuguese), Louis Segond 1910 (French), Lutherbibel 1912 (German) or Riveduta 1927 (Italian) where it matches verse for verse, otherwise the Berean Standard Bible’s, labelled. The Pro cache also holds the Spanish, Portuguese, French, German and Italian gloss and short definition. It makes no network request for daily content.</p>
+  <p>The optional Word of the Day widget receives a local cache of curated words from the app, in English, Spanish, Portuguese, French, German and Italian. It shows the word in its own language when available; otherwise it shows the English word. Without Pro it receives only the headword (in a translated language, the first line of the word’s translated Word Study card), the language label and the verse reference/identifier. Pro (or Colophon Plus, while it is active) also supplies the Greek or Hebrew word, its transliteration and the verse text for supported widget sizes: in each translated language, that language’s verse from the Reina-Valera 1909 (Spanish), Bíblia Livre (Portuguese), Louis Segond 1910 (French), Lutherbibel 1912 (German) or Riveduta 1927 (Italian) where it matches verse for verse, otherwise the Berean Standard Bible’s, labelled. The Pro cache also holds the Spanish, Portuguese, French, German and Italian gloss and short definition. It makes no network request for daily content.</p>
   <p>On iOS the app and WidgetKit extension share this cache and a locally generated installation marker through the App Group group.com.erekstudio.colophon. The marker distinguishes this installation from stale widget data; it is not an advertising identifier and is never transmitted. Android stores equivalent widget data locally. Widget links open the app on your device, where purchase access is checked again. The cache is refreshed when you open the app and when purchase ownership changes. This does not introduce any new collection by Colophon.</p>
+
+  <h2>Bible first on Android and Verse of the Day first on iOS (optional)</h2>
+  <p><strong>Bible first on Android.</strong> Bible first is an optional Android accessibility service. It reads only the package name of the app that comes to the front, never what is on the screen, and it does nothing in other apps. When one of the apps you chose opens during the hours you set, Colophon shows the Verse of the Day first. The apps you choose and your hours stay on your phone: they are excluded from your device’s backup and from transfer to another device, and they are never sent to Erek Studio. You can switch Bible first off in Colophon or in Android’s settings.</p>
+  <p><strong>Verse of the Day first on iOS.</strong> On iOS, Verse of the Day first is an optional action that you add to your own automation in Apple’s Shortcuts app. It runs on your device, and its settings are kept in Colophon’s own storage on your device. Colophon cannot see which apps you chose in Shortcuts, and nothing is sent to Erek Studio.</p>
 
   <h2>Fellowship (optional)</h2>
   <p>Fellowship is an optional community inside Colophon: a Prayer Wall, where members post
@@ -124,7 +131,7 @@
   Spanish and Portuguese, and private messages between people who share a room. Only
   Colophon users can join, and a Fellowship account
   is separate from any chat account in Erek Studio’s games. Fellowship is for adults (18 and
-  over). Nothing in it is needed to read the Bible, keep notes or use Colophon Pro. On supported iPhones and iPads, opening Fellowship starts the age check before you sign in. The app saves your consent choices on the device before sign-in. If you buy or restore Chat+ without a Fellowship account, the store’s purchase proof is sent to our server for verification.</p>
+  over). Nothing in it is needed to read the Bible, keep notes or use Colophon Pro. On supported iPhones and iPads, opening Fellowship starts the age check before you sign in. The app saves your consent choices on the device before sign-in. If you buy or restore Colophon Plus without a Fellowship account, the store’s purchase proof is sent to our server for verification.</p>
   <p><strong>What Fellowship keeps, and only if you use it:</strong></p>
   <ul>
     <li><strong>Your sign-in:</strong> the account identifier that Sign in with Apple (on iPhone
@@ -133,7 +140,7 @@
     reads only the identifier.</li>
     <li><strong>Your profile:</strong> your nickname, your birth year (Fellowship is for adults; the year is what you tell us, and we cannot check it), the emoji you pick as your avatar, and an optional display name and “About you”
     line. Fellowship has no profile photos, and it never asks for your country or city.</li>
-    <li><strong>Your age check:</strong> when you open Fellowship on iPhone or iPad (iOS 26 and later), even before you sign in, Colophon asks your app store whether you are an adult, through Apple’s Declared Age Range. The store may first ask you whether to share an age range. (Colophon on Android does not ask Google Play for this yet.) Only the outcome leaves your device (adult, under 18, unknown, declined, unavailable or error), with the time the app checked, the kind of age declaration the store reports, whether the store says age rules apply to you. The store and device countries travel in separate request headers. Colophon sends the age-check data in a request header with sign-in and Fellowship requests while you use it. The server keeps the latest outcome and a record of when each distinct store answer first arrived, for as long as your Fellowship account exists, and deletes them with it. The store’s age range itself is never sent. <strong>How the outcome is used:</strong> if the store says you are under 18, Fellowship is closed to you, wherever you are; this applies in this version already. When a store result of “under 18” is recorded on a Fellowship account, only a recorded decision by a person at Erek Studio can lift the store-age block on that account. You can ask for a review at the address below. If the store says you are an adult, or gives no answer (you chose not to share, your device or store does not offer it, there was an error, or you use Android, where Colophon does not ask yet), and there is no store-minor record for the account, nothing is refused on that basis. Fellowship then relies on the birth year you give, which we cannot check, and an answer that is missing is recorded as missing. Where the law of your country asks for a store answer (we apply this in Brazil, Australia and Singapore), the server notes that none was given; in this version that note does not close Fellowship. Colophon hides Chat+ offers, including on the Pro page, while the app detects an active Fellowship refusal for age or a ban on this device. When the app saves a refusal note, it records the kind of refusal in its settings on your device. If the note is associated with a Fellowship account, it includes a one-way hash of that account’s identifier. The note contains no age range. Like the app’s other settings, the note may be included in your device’s own backup. The app clears an account’s note when Fellowship admits you again or when the app sees that the account has changed or signed out, including after in-app account deletion. The outcome is never used for advertising, analytics or profiling.</li>
+    <li><strong>Your age check:</strong> when you open Fellowship on iPhone or iPad (iOS 26 and later), even before you sign in, Colophon asks your app store whether you are an adult, through Apple’s Declared Age Range. The store may first ask you whether to share an age range. (Colophon on Android does not ask Google Play for this yet.) Only the outcome leaves your device (adult, under 18, unknown, declined, unavailable or error), with the time the app checked, the kind of age declaration the store reports, whether the store says age rules apply to you. The store and device countries travel in separate request headers. Colophon sends the age-check data in a request header with sign-in and Fellowship requests while you use it. The server keeps the latest outcome and a record of when each distinct store answer first arrived, for as long as your Fellowship account exists, and deletes them with it. The store’s age range itself is never sent. <strong>How the outcome is used:</strong> if the store says you are under 18, Fellowship is closed to you, wherever you are; this applies in this version already. When a store result of “under 18” is recorded on a Fellowship account, only a recorded decision by a person at Erek Studio can lift the store-age block on that account. You can ask for a review at the address below. If the store says you are an adult, or gives no answer (you chose not to share, your device or store does not offer it, there was an error, or you use Android, where Colophon does not ask yet), and there is no store-minor record for the account, nothing is refused on that basis. Fellowship then relies on the birth year you give, which we cannot check, and an answer that is missing is recorded as missing. Where the law of your country asks for a store answer (we apply this in Brazil, Australia and Singapore), the server notes that none was given; in this version that note does not close Fellowship. Colophon hides Colophon Plus offers, including on the Pro page, while the app detects an active Fellowship refusal for age or a ban on this device. When the app saves a refusal note, it records the kind of refusal in its settings on your device. If the note is associated with a Fellowship account, it includes a one-way hash of that account’s identifier. The note contains no age range. Like the app’s other settings, the note may be included in your device’s own backup. The app clears an account’s note when Fellowship admits you again or when the app sees that the account has changed or signed out, including after in-app account deletion. The outcome is never used for advertising, analytics or profiling.</li>
     <li><strong>What you share:</strong> prayer requests (each with the language it is written
     in, so that the Prayer Wall can show it in the right one), comments, messages in the
     Fellowship rooms, private messages, and your “I prayed” taps.</li>
@@ -149,13 +156,13 @@
     the push token. Colophon contains no other Firebase service and no analytics.
     Notifications never contain the text of a prayer request, comment or message, or anyone’s
     name.</li>
-    <li><strong>Your Chat+ status:</strong> the App Store’s or Google Play’s record of a Chat+
+    <li><strong>Your Colophon Plus status:</strong> the App Store’s or Google Play’s record of a Colophon Plus
     subscription (transaction ID, product and expiry), so the server can verify it. On Google
     Play the record includes the purchase token, which the server keeps so it can ask Google
     about renewals, cancellations and refunds. We never receive your payment details.</li>
   </ul>
   <p><strong>Why:</strong> to run Fellowship — to sign you in, show what you share to the
-  members you share it with, deliver notifications, verify Chat+, apply the community rules
+  members you share it with, deliver notifications, verify Colophon Plus, apply the community rules
   and the age limit, keep a record of what you agreed to, and keep the community safe.</p>
   <p><strong>Who processes it for us:</strong></p>
   <ul>
@@ -167,6 +174,7 @@
     the App Store and Apple’s push service; on Android, Sign in with Google, Google Play and Firebase Cloud Messaging.</li>
     <li><strong>An alert service</strong>, if Erek Studio has set one up (a messaging app), receives a short note each time a member files a report in Fellowship: the report’s number, the kind of item, the reason, its language and whether the item was taken out of view at once, never any text or name.</li>
   </ul>
+  <p><strong>Emails to the Erek Studio team.</strong> Each new prayer request and each new report is sent by email to the Erek Studio team’s inbox, so that a person can pray for each request and act on reports. For a prayer request, the email contains the request’s text (for an Unspoken request, only “An unspoken request”) and its language. For a report, it contains the reason and the reported content. We do not promise a time for any of this.</p>
   <p>No advertising or analytics company receives anything from Fellowship.</p>
   <p><strong>Sensitive information.</strong> Fellowship is a Christian community, so taking part
   can reveal your religious beliefs, and a prayer request may say something about your health
@@ -192,7 +200,7 @@
     your messages, prayer requests and comments is removed at once (with the comments and
     “I prayed” taps under your requests, and any report copies of them), and your conversations
     close. Other report copies follow the 365-day rule above. Account deletion also deletes the account’s store-minor record. A sign-in block from a ban or the birth-year check can remain. The store’s record of a
-    Chat+ subscription (on Google Play, with its purchase token) stays without a link to any
+    Colophon Plus subscription (on Google Play, with its purchase token) stays without a link to any
     account, so that a subscription you still pay for can be restored to a new Fellowship
     account. If you no longer have the app, you can ask us by email to delete your account:
     <a href="https://mustafasalimerek-bit.github.io/colophon-privacy/delete.html">Deleting your Fellowship account</a> says how, and what is deleted
@@ -205,11 +213,11 @@
 
   <h2>Purchases</h2>
   <p>Colophon offers a one-time Pro unlock and optional tips through the App Store and Google
-  Play, and an optional Chat+ subscription, sold in Fellowship and on the Colophon Pro page.
+  Play, and an optional Colophon Plus subscription (called Chat+ before version 1.7), sold in Fellowship and on the Colophon Pro page.
   These purchases are handled by Apple and Google; we never receive or store your payment
-  details. For Chat+, the chat server receives the store’s record of the subscription to verify
-  it, as described under Fellowship. If you buy Chat+ on the Colophon Pro page without a
-  Fellowship account, the server verifies the receipt and does not retain it. Buying or restoring Chat+ sends the receipt for verification even without a Fellowship account. If you later sign in, the app sends the purchase proof again to link the subscription to that account. Apple’s and Google’s privacy
+  details. For Colophon Plus, the chat server receives the store’s record of the subscription to verify
+  it, as described under Fellowship. If you buy Colophon Plus on the Colophon Pro page without a
+  Fellowship account, the server verifies the receipt and does not retain it. Buying or restoring Colophon Plus sends the receipt for verification even without a Fellowship account. If you later sign in, the app sends the purchase proof again to link the subscription to that account. Apple’s and Google’s privacy
   policies govern the transactions.</p>
 
   <h2>Bible text and study data</h2>
