@@ -56,3 +56,38 @@ Not changed: `delete.html` in all six languages (not in the task's file list, bu
 10. **Localized feature names.** "La Biblia primero", "Versículo del día", "Bibel zuerst", "La Bible d'abord", "Prima la Bibbia", etc. are my translations, with the English name in brackets. Match them to the app's actual UI strings. The email's literal "An unspoken request" is kept in English in every language.
 11. **Trial wording.** The "at least 24 hours before the end of the trial" rule is written for both stores, as given. Google Play lets users cancel any time before the trial ends; check this and EU withdrawal rules. The US prices ($3.99 a month, $24.99 a year) were left as they were; confirm they still hold for Colophon Plus.
 12. **delete.html** (six languages) still says "Chat+"; it was outside the listed files.
+
+## Round 2 — 011-metinsiz-eposta-ve-yasal, Part B
+
+Owner's decision: emails to the team carry no user content. The request's text stays on Erek Studio's server under the 30-day rule, and the team reads it only through a private link.
+
+### Changes
+- **Privacy policy** (`index.html`, `de/ es/ fr/ it/ pt/index.html`), paragraph "Emails to the Erek Studio team", rewritten:
+  > When a member posts a new prayer request or files a new report, an email tells the Erek Studio team about it, with the request's language or the report's reason, so that a person can pray for each request and act on reports. The email contains no request text, no reported content and no names. The team reads a request on Erek Studio's server through a private link, and the request is deleted there under the usual 30-day rule described below. We do not promise a time for any of this.
+- **Fellowship terms** (`fellowship-terms.html`, `es/ pt/`), prayer-requests section:
+  > When a member posts a new prayer request, an email tells the Erek Studio team about it, with the request's language, so that a person can pray for each request. The email contains no request text and no names. The team reads the request on Erek Studio's server through a private link, and it is deleted there under the usual 30-day rule described below.
+
+  Moderation section:
+  > The Erek Studio team is also told about each new report by email, with its reason, so that a person can act on it; the email contains no reported content and no names.
+- **Feature names**, from `lib/l10n/app_*.arb` on `duet/colophon-android-lock` in `colophon` (read only):
+  - `bibleFirstTitle` is "Bible first" in all six languages, so every translated form ("Bibel zuerst", "La Biblia primero", "A Bíblia primeiro", "La Bible d'abord", "Prima la Bibbia") is now "Bible first", and the bracketed English names are gone.
+  - The iOS action is named as the Shortcuts guide names it (`bibleFirstIosGuideStep8` with `bibleFirstVerseTitle`): en "Verse of the Day first", de „Zuerst der Vers des Tages“, es «Primero, el versículo del día», fr « D'abord le verset du jour », it «Prima il versetto del giorno», pt "Primeiro, o versículo do dia".
+  - The Shortcuts app's name now matches the guide (`bibleFirstIosGuideStep1`). Italian was "Comandi" and is now "Comandi Rapidi"; the others already matched.
+  - In Portuguese, "Ele é executado" (about the action) became "Ela é executada".
+- **`delete.html`** (six languages): "Chat+" is now "Colophon Plus" (German compounds "Colophon-Plus-Abo", "Colophon-Plus-Kaufnachweise"). The "last updated" date is now 2026-12-21.
+
+### Checks
+- All 15 changed pages pass the tag-balance check.
+- No page says an email contains a request's text or reported content. The remaining mentions are the new "contains no ..." sentences and the existing alert-service bullet, which already said "never any text or name".
+- "An unspoken request" no longer appears on any page.
+- "Last updated" is 2026-12-21 on every changed page.
+
+### Closed open questions
+Round 1 items 1 (inbox copies), 2 (email provider as a processor of faith or health data), 9 (email contents), 10 (localized names) and 12 (delete.html) are closed. Item 3 now applies only to the private-link page, not to email. Item 5 is consistent again: neither the alert note nor the email carries text.
+
+### Still open, or new
+1. **Publish order.** The pages now say the emails carry no text. Publish this branch only after the erek-chat change (Part A) is live. Until then, the deployed worker still sends the text.
+2. **Report email details.** Part A's report email carries the kind, the app, the time and the item ids, as well as the reason. The pages name only the reason and say "no reported content and no names"; they don't say "only". That is true, but you can add the ids if you want the list to be complete.
+3. **iOS not shown yet?** The ARB notes mark the iOS "Bible first" verse page and Shortcuts guide as "groundwork, not shown yet". If iOS Bible first is not in 1.7, the iOS paragraph describes a feature that hasn't shipped. Confirm before publishing.
+4. **The app calls the iOS feature "Bible first" too** ("Bible first on iPhone"). The policy calls it by the action's name, as asked. Both names appear in the app.
+5. Round 1 items 4 (24-hour report promises), 6 (prayer topic details), 7 (iOS backup), 8 (Google Play prominent disclosure) and 11 (trial wording, prices) are unchanged.
