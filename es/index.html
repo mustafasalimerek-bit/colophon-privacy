@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>Colophon — Política de privacidad</h1>
-  <p class="updated">Última actualización: 2026-12-21</p>
+  <p class="updated">Última actualización: 2026-12-15</p>
   <p class="langs" lang="es"><a href="../" hreflang="en" lang="en">English</a> · <span aria-current="true">Español</span> · <a href="../pt/" hreflang="pt" lang="pt">Português</a> · <a href="../fr/" hreflang="fr" lang="fr">Français</a> · <a href="../de/" hreflang="de" lang="de">Deutsch</a> · <a href="../it/" hreflang="it" lang="it">Italiano</a></p>
 
   <p class="lede">Colophon es una Biblia de estudio privada. Esta política explica, con
@@ -42,20 +42,20 @@
   Studio: el Culto del domingo (Sunday Worship, parte de Colophon Pro) descarga de él el
   servicio de cada semana —el mismo texto para todos, sin iniciar sesión— y Fellowship, el
   Muro de oración y el chat opcionales, que pide iniciar sesión y guarda lo que compartes allí
-  en el servidor de chat de Erek Studio. Colophon también pide a ese servidor el tema de oración de hoy, sin iniciar sesión y sin ningún identificador. Todo ello se describe más abajo. Fellowship se ofrece en
+  en el servidor de chat de Erek Studio. Colophon también pide a ese servidor el tema de oración de hoy, sin iniciar sesión y sin ningún identificador. La Guía bíblica, una IA opcional que responde preguntas a partir de las Escrituras, envía las preguntas que haces a Anthropic a través de la pasarela de IA de Colophon, y solo después de que des tu consentimiento. Todo ello se describe más abajo. Fellowship se ofrece en
   inglés, español y portugués, y esta política se publica en inglés, español, portugués, francés, alemán e italiano.
   Colophon no muestra anuncios y no incluye ningún SDK de publicidad ni de analítica. En iOS
   pide una vez permiso de seguimiento; la sección correspondiente explica por qué, y por qué
   tu respuesta no cambia nada.</p>
 
-  <h2>Fuera de Fellowship y del Culto del domingo, no recopilamos nada</h2>
+  <h2>Fuera de Fellowship, del Culto del domingo y de la Guía bíblica, no recopilamos nada</h2>
   <p>Leer en todas las traducciones incluidas, buscar en las Escrituras, las notas, los
   subrayados, los marcadores, los cuadernos, el estudio de palabras, la Confesión y el resto de
   Colophon Pro no necesitan una cuenta de Colophon ni iniciar sesión. No recibimos ni guardamos
   nada de lo que haces con ellos, y nunca vendemos tu información personal. No hay analítica,
   ni informes de fallos, ni SDK de publicidad en la app. Colophon no envía tu lectura de la Biblia, tus búsquedas, tus notas ni tus subrayados ni a nosotros ni a nadie más. Salen de tu dispositivo solo si los exportas o los compartes, o si la copia de seguridad de tu propio dispositivo los incluye.</p>
   <p>Las descargas opcionales de narración y de Biblias contactan con GitHub, y la descarga semanal del
-  Culto del domingo y el tema de oración de hoy contactan con el servidor de Erek Studio, como se describe más abajo. No se
+  Culto del domingo y el tema de oración de hoy contactan con el servidor de Erek Studio, como se describe más abajo. En iPhone, los pasos de configuración de Bible first pueden descargarse de este sitio web, y la Guía bíblica envía las preguntas que haces a la pasarela de IA de Colophon y a Anthropic; ambas cosas se describen más abajo. No se
   lee ningún identificador publicitario ni se muestra ningún formulario de consentimiento
   publicitario. Si decides usar Fellowship, la sección «Fellowship (opcional)» de abajo dice
   exactamente qué guarda, para qué y durante cuánto tiempo.</p>
@@ -171,6 +171,16 @@
   <h2>Bible first en Android y «Primero, el versículo del día» en iOS (opcional)</h2>
   <p><strong>Bible first en Android.</strong> Bible first es un servicio de accesibilidad opcional de Android. Lee solo el nombre de paquete de la app que pasa al primer plano, nunca lo que hay en la pantalla, y no hace nada dentro de otras apps. Cuando una de las apps que elegiste se abre durante las horas que fijaste, Colophon muestra primero el Versículo del día. Las apps que eliges y tus horas se quedan en tu teléfono: quedan excluidas de la copia de seguridad del dispositivo y de la transferencia a otro dispositivo, y nunca se envían a Erek Studio. Puedes desactivar Bible first en Colophon o en los ajustes de Android.</p>
   <p><strong>«Primero, el versículo del día» en iOS.</strong> En iOS, «Primero, el versículo del día» es una acción opcional que añades a tu propia automatización en la app Atajos de Apple. Se ejecuta en tu dispositivo, y sus ajustes se guardan en el almacenamiento propio de Colophon en tu dispositivo. Colophon no puede ver qué apps elegiste en Atajos, y no se envía nada a Erek Studio.</p>
+  <p><strong>Pasos de configuración en iPhone.</strong> Colophon puede descargar de este sitio web sus instrucciones de configuración de Atajos (<code>bible-first-ios-guide.json</code>), para que puedan actualizarse cuando cambie iOS. La solicitud no lleva datos personales. Como cualquier alojamiento web, GitHub, que aloja este sitio, puede registrar la dirección IP de tu dispositivo.</p>
+
+  <h2 id="bible-guide">Guía bíblica (opcional)</h2>
+  <p>La Guía bíblica es una IA que responde a tus preguntas a partir de las Escrituras. Es opcional, y Colophon te pide tu consentimiento en la app antes de tu primera pregunta. Puedes retirarlo en Ajustes; al retirarlo también se eliminan las conversaciones guardadas en tu dispositivo.</p>
+  <p><strong>Qué se envía y a quién.</strong> Cuando haces una pregunta, Colophon envía tu pregunta, hasta los últimos 8 mensajes de esa conversación, la referencia de un versículo si adjuntaste uno, el idioma de la app y el identificador corto de la traducción de la Biblia que lees. No se envía ningún nombre, correo electrónico ni cuenta. Esto va a la pasarela de IA de Colophon, que Erek Studio opera en Cloudflare, y a Anthropic, que escribe la respuesta con su modelo Claude como proveedor de servicios. Anthropic lo trata según sus condiciones comerciales de API.</p>
+  <p><strong>Qué guarda la pasarela.</strong> La pasarela no guarda tu pregunta ni la respuesta. Cuenta las respuestas de cada instalación anónima de Colophon (3 al día gratis; Colophon Plus da más) y guarda registros que no contienen preguntas ni respuestas.</p>
+  <p><strong>Contra el abuso.</strong> Para impedir el abuso, la pasarela comprueba que la solicitud viene de una copia auténtica de Colophon (Apple App Attest en iPhone, Google Play Integrity en Android) y usa un identificador de instalación aleatorio creado en tu dispositivo. Si estás suscrito a Colophon Plus, comprueba con Apple o Google el justificante de compra de la tienda.</p>
+  <p><strong>Denunciar una respuesta.</strong> Si denuncias una respuesta, Colophon envía a Erek Studio esa pregunta y esa respuesta, el motivo que elegiste y el identificador anónimo de instalación. Estas denuncias se guardan 90 días para revisarlas y después se eliminan.</p>
+  <p><strong>En tu dispositivo.</strong> Tus conversaciones se guardan solo en tu dispositivo. Quedan fuera de los archivos de copia de seguridad y de las exportaciones de Colophon.</p>
+  <p><strong>Contenido relacionado con la fe.</strong> Tus preguntas pueden revelar tu fe. Colophon las trata para la Guía bíblica sobre la base de tu consentimiento explícito (en la UE, RGPD art. 9(2)(a)), que das en la app y puedes retirar en cualquier momento.</p>
 
   <h2>Fellowship (opcional)</h2>
   <p>Fellowship es una comunidad opcional dentro de Colophon: un Muro de oración, donde los
@@ -279,13 +289,12 @@
 
   <h2>Menores</h2>
   <p>Colophon no está dirigido a menores. Sus herramientas bíblicas y de estudio no recopilan
-  datos de nadie, tampoco de menores; la descarga semanal del Culto del domingo se describe
-  arriba. Fellowship es para adultos: pide tu año de nacimiento, en iPhone y iPad (iOS 26 y
+  datos de nadie, tampoco de menores; la descarga semanal del Culto del domingo y la Guía bíblica se describen arriba. Fellowship es para adultos: pide tu año de nacimiento, en iPhone y iPad (iOS 26 y
   posteriores) también pregunta a tu tienda de aplicaciones si eres adulto, y está cerrada a cualquier persona que la tienda diga que es menor de 18 años y a quien indique un año de nacimiento que la haría menor de 18 (19 en Corea). El año de nacimiento es solo lo que nos dices, y donde la tienda no da respuesta es lo único que tenemos. No hay publicidad ni elaboración de perfiles de ningún tipo.</p>
 
   <h2>Tus derechos</h2>
   <p>Mustafa Salim Erek, una persona física que publica Colophon como Erek Studio (no es una
-  empresa), decide cómo se usan los datos de Fellowship: según el RGPD es el responsable del
+  empresa), decide cómo se usan los datos de Fellowship y de la Guía bíblica: según el RGPD es el responsable del
   tratamiento y, según la LGPD de Brasil, el <em>controlador</em>. No hay delegado de
   protección de datos; la dirección de abajo es el canal para cualquier solicitud.</p>
   <p>Vivas donde vivas, puedes pedir qué datos tuyos guarda Fellowship, pedir que los

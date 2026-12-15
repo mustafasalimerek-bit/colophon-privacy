@@ -33,25 +33,25 @@
 <body>
 <main>
   <h1>Colophon — Privacy Policy</h1>
-  <p class="updated">Last updated: 2026-12-21</p>
+  <p class="updated">Last updated: 2026-12-15</p>
   <p class="langs" lang="en"><span aria-current="true">English</span> · <a href="es/" hreflang="es" lang="es">Español</a> · <a href="pt/" hreflang="pt" lang="pt">Português</a> · <a href="fr/" hreflang="fr" lang="fr">Français</a> · <a href="de/" hreflang="de" lang="de">Deutsch</a> · <a href="it/" hreflang="it" lang="it">Italiano</a></p>
 
   <p class="lede">Colophon is a private study Bible. This policy explains, plainly,
   what the app does with your information. The short version: <strong>your reading, notes and highlights are not sent to Erek Studio or anyone else unless you choose to export them, and none of it needs an account; your device’s own backup, if you use one, may include them.</strong> Two optional parts of Colophon use Erek Studio’s server: Sunday
   Worship (Colophon Pro) downloads each week’s service from it — the same text for everyone,
   with no sign-in — and Fellowship, the optional Prayer Wall and chat, needs sign-in and keeps
-  what you share there on Erek Studio’s chat server. Colophon also asks that server for today’s prayer topic, with no sign-in and no identifier. All three are described below. Fellowship is offered in English, Spanish and Portuguese, and this
+  what you share there on Erek Studio’s chat server. Colophon also asks that server for today’s prayer topic, with no sign-in and no identifier. Bible Guide, an optional AI that answers questions from Scripture, sends the questions you ask through Colophon’s AI gateway to Anthropic, and only after you consent. All of these are described below. Fellowship is offered in English, Spanish and Portuguese, and this
   policy is published in English, Spanish, Portuguese, French, German and Italian. Colophon shows
   no ads and links no advertising or analytics SDK of any kind. On iOS it does ask once for tracking permission;
   the section below explains why, and why your answer changes nothing.</p>
 
-  <h2>Outside Fellowship and Sunday Worship, we collect nothing</h2>
+  <h2>Outside Fellowship, Sunday Worship and Bible Guide, we collect nothing</h2>
   <p>Reading in every bundled translation, Scripture search, notes, highlights, bookmarks,
   notebooks, word study, Confession and the rest of Colophon Pro need no Colophon
   account and no sign-in. We do not receive or store anything you do with them, and we never
   sell your personal information. There is no analytics, no crash reporting, and no advertising SDK in the app.
   Colophon does not send your Bible reading, your searches, your notes or your highlights to us or to anyone else. They leave your device only if you export or share them, or if your device’s own backup includes them.</p>
-  <p>Optional narration and Bible downloads contact GitHub, and Sunday Worship’s weekly download and today’s prayer topic contact Erek Studio’s server, as described below. No advertising identifier is read and no advertising consent form is shown. If you choose to use Fellowship, the “Fellowship (optional)” section below says exactly what it keeps, why, and for how long.</p>
+  <p>Optional narration and Bible downloads contact GitHub, and Sunday Worship’s weekly download and today’s prayer topic contact Erek Studio’s server, as described below. On iPhone, Bible first’s setup steps may be downloaded from this website, and Bible Guide sends the questions you ask to Colophon’s AI gateway and to Anthropic; both are described below. No advertising identifier is read and no advertising consent form is shown. If you choose to use Fellowship, the “Fellowship (optional)” section below says exactly what it keeps, why, and for how long.</p>
 
   <h2>The iOS tracking prompt</h2>
   <p>On iOS, Colophon asks once for permission to track you. Whatever you answer, nothing
@@ -124,6 +124,16 @@
   <h2>Bible first on Android and Verse of the Day first on iOS (optional)</h2>
   <p><strong>Bible first on Android.</strong> Bible first is an optional Android accessibility service. It reads only the package name of the app that comes to the front, never what is on the screen, and it does nothing in other apps. When one of the apps you chose opens during the hours you set, Colophon shows the Verse of the Day first. The apps you choose and your hours stay on your phone: they are excluded from your device’s backup and from transfer to another device, and they are never sent to Erek Studio. You can switch Bible first off in Colophon or in Android’s settings.</p>
   <p><strong>Verse of the Day first on iOS.</strong> On iOS, Verse of the Day first is an optional action that you add to your own automation in Apple’s Shortcuts app. It runs on your device, and its settings are kept in Colophon’s own storage on your device. Colophon cannot see which apps you chose in Shortcuts, and nothing is sent to Erek Studio.</p>
+  <p><strong>Setup steps on iPhone.</strong> Colophon may download its Shortcuts setup instructions (<code>bible-first-ios-guide.json</code>) from this website, so that they can be updated when iOS changes. The request carries no personal data. Like any web host, GitHub, which hosts this website, may log your device’s IP address.</p>
+
+  <h2 id="bible-guide">Bible Guide (optional)</h2>
+  <p>Bible Guide is an AI that answers your questions from Scripture. It is optional, and Colophon asks for your consent in the app before your first question. You can withdraw your consent in Settings; withdrawing also deletes the conversations saved on your device.</p>
+  <p><strong>What is sent, and to whom.</strong> When you ask a question, Colophon sends your question, up to the last 8 messages of that conversation, the reference of a verse if you attached one, the app’s language and the short id of the Bible translation you read. No name, email or account is sent. This goes to Colophon’s AI gateway, which Erek Studio operates on Cloudflare, and to Anthropic, which writes the answer with its Claude model as a service provider. Anthropic processes it under its commercial API terms.</p>
+  <p><strong>What the gateway keeps.</strong> The gateway does not store your question or the answer. It counts answers for each anonymous installation of Colophon (3 a day free; Colophon Plus gets more) and keeps logs that contain no questions or answers.</p>
+  <p><strong>Against abuse.</strong> To stop abuse, the gateway checks that the request comes from a genuine copy of Colophon (Apple App Attest on iPhone, Google Play Integrity on Android), and it uses a random installation identifier created on your device. If you subscribe to Colophon Plus, it checks the store’s purchase proof with Apple or Google.</p>
+  <p><strong>Reporting an answer.</strong> If you report an answer, Colophon sends that question and answer, the reason you chose and the anonymous installation identifier to Erek Studio. Reports are kept for 90 days so that we can review them, then deleted.</p>
+  <p><strong>On your device.</strong> Your conversations are saved only on your device. They are left out of Colophon’s backup files and exports.</p>
+  <p><strong>Faith-related content.</strong> Your questions may reveal your faith. Colophon processes them for Bible Guide on the basis of your explicit consent (in the EU, GDPR art. 9(2)(a)), which you give in the app and can withdraw at any time.</p>
 
   <h2>Fellowship (optional)</h2>
   <p>Fellowship is an optional community inside Colophon: a Prayer Wall, where members post
@@ -225,13 +235,13 @@
 
   <h2>Children</h2>
   <p>Colophon is not directed at children. Its Bible and study tools collect no data from
-  anyone, including children; Sunday Worship’s weekly download is described above. Fellowship
+  anyone, including children; Sunday Worship’s weekly download and Bible Guide are described above. Fellowship
   is for adults: it asks for your birth year, on iPhone and iPad (iOS 26 and later) it also
   asks your app store whether you are an adult. It is closed to anyone the store says is under 18, and to anyone who gives a birth year that would make them under 18 (19 in Korea). A birth year is only what you tell us, and where a store gives no answer it is all we have. There is no advertising and no profiling of any kind.</p>
 
   <h2>Your rights</h2>
   <p>Mustafa Salim Erek, an individual who publishes Colophon as Erek Studio (not a company),
-  decides how Fellowship’s data is used: under the GDPR he is the controller, and under
+  decides how the data of Fellowship and Bible Guide is used: under the GDPR he is the controller, and under
   Brazil’s LGPD the <em>controlador</em>. There is no data protection officer; the address
   below is the channel for every request.</p>
   <p>Wherever you live, you can ask what Fellowship holds about you, ask us to correct or
