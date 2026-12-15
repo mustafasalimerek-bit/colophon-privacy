@@ -54,7 +54,7 @@
   e nunca vendemos suas informações pessoais. Não há análise de uso, nem relatórios de falhas,
   nem SDK de publicidade no app. O Colophon não envia sua leitura da Bíblia, suas buscas, suas anotações nem seus destaques, nem a nós nem a ninguém. Eles saem do seu aparelho apenas se você os exportar ou compartilhar, ou se o backup do próprio aparelho os incluir.</p>
   <p>Os downloads opcionais de narração e de Bíblias contatam o GitHub, e o download semanal do Culto de
-  domingo e o tema de oração de hoje contatam o servidor da Erek Studio, como descrito abaixo. No iPhone, os passos de configuração do Bible first podem ser baixados deste site, e o Guia bíblico envia as perguntas que você faz ao gateway de IA do Colophon e à Anthropic; os dois são descritos abaixo. Nenhum identificador de
+  domingo e o tema de oração de hoje contatam o servidor da Erek Studio, como descrito abaixo. No iPhone e no iPad, os passos de configuração do Bible first podem ser baixados deste site, e o Guia bíblico envia as perguntas que você faz ao gateway de IA do Colophon e à Anthropic; os dois são descritos abaixo. Nenhum identificador de
   publicidade é lido e nenhum formulário de consentimento de publicidade é exibido. Se você
   escolher usar o Fellowship, a seção “Fellowship (opcional)” abaixo diz exatamente o que ele
   guarda, por quê e por quanto tempo.</p>
@@ -162,19 +162,19 @@
   atualizado quando você abre o app e quando a titularidade da compra muda. Isso não introduz
   nenhuma coleta nova por parte do Colophon.</p>
 
-  <h2>Bible first no Android e “Primeiro, o versículo do dia” no iOS (opcional)</h2>
+  <h2>Bible first (opcional)</h2>
   <p><strong>Bible first no Android.</strong> O Bible first é um serviço de acessibilidade opcional do Android. Ele lê apenas o nome do pacote do app que vem para o primeiro plano, nunca o que está na tela, e não faz nada dentro de outros apps. Quando um dos apps que você escolheu é aberto durante os horários que você definiu, o Colophon mostra primeiro o Versículo do dia. Os apps que você escolhe e os seus horários ficam no seu telefone: são excluídos do backup do aparelho e da transferência para outro aparelho, e nunca são enviados à Erek Studio. Você pode desativar o Bible first no Colophon ou nas configurações do Android.</p>
-  <p><strong>“Primeiro, o versículo do dia” no iOS.</strong> No iOS, “Primeiro, o versículo do dia” é uma ação opcional que você adiciona à sua própria automação no app Atalhos da Apple. Ela é executada no seu aparelho, e as configurações dela ficam no armazenamento do próprio Colophon no seu aparelho. O Colophon não consegue ver quais apps você escolheu nos Atalhos, e nada é enviado à Erek Studio.</p>
-  <p><strong>Passos de configuração no iPhone.</strong> O Colophon pode baixar deste site as instruções de configuração dos Atalhos (<code>bible-first-ios-guide.json</code>), para que possam ser atualizadas quando o iOS mudar. A solicitação não leva dados pessoais. Como qualquer hospedagem de sites, o GitHub, que hospeda este site, pode registrar o endereço IP do seu aparelho.</p>
+  <p><strong>Bible first no iPhone e no iPad.</strong> No iPhone e no iPad, o Bible first funciona com uma ação opcional, “Primeiro, o versículo do dia”, que você adiciona à sua própria automação no app Atalhos da Apple. Ela é executada no seu aparelho. As configurações dela, e o horário em que a ação foi executada pela última vez, ficam no armazenamento do próprio Colophon no seu aparelho; o app usa esse horário para mostrar “o Atalhos a executou pela última vez em …”. O Colophon não consegue ver quais apps você escolheu nos Atalhos, e nada é enviado à Erek Studio.</p>
+  <p><strong>Passos de configuração no iPhone e no iPad.</strong> O Colophon pode baixar deste site as instruções de configuração dos Atalhos (<code>bible-first-ios-guide.json</code>), para que possam ser atualizadas quando o iOS mudar. A solicitação não leva dados pessoais. Como qualquer hospedagem de sites, o GitHub, que hospeda este site, pode registrar o endereço IP do seu aparelho.</p>
 
   <h2 id="bible-guide">Guia bíblico (opcional)</h2>
   <p>O Guia bíblico é uma IA que responde às suas perguntas com base nas Escrituras. Ele é opcional, e o Colophon pede o seu consentimento no app antes da sua primeira pergunta. Você pode retirá-lo em Configurações; ao retirá-lo, as conversas salvas no seu aparelho também são excluídas.</p>
-  <p><strong>O que é enviado, e para quem.</strong> Quando você faz uma pergunta, o Colophon envia a sua pergunta, até as últimas 8 mensagens dessa conversa, a referência de um versículo se você anexou um, o idioma do app e o identificador curto da tradução da Bíblia que você lê. Nenhum nome, e-mail ou conta é enviado. Isso vai para o gateway de IA do Colophon, que a Erek Studio opera na Cloudflare, e para a Anthropic, que escreve a resposta com o seu modelo Claude como prestadora de serviços. A Anthropic trata esses dados segundo os seus termos comerciais de API.</p>
+  <p><strong>O que é enviado, e para quem.</strong> Quando você faz uma pergunta, o Colophon envia a sua pergunta e até 7 mensagens anteriores dessa conversa, a referência de um versículo se você anexou um, o idioma do app e o identificador curto da tradução da Bíblia que você lê. Nenhum nome, e-mail ou conta é enviado. Isso vai para o gateway de IA do Colophon, que a Erek Studio opera na Cloudflare, e para a Anthropic, que escreve a resposta com o seu modelo Claude como prestadora de serviços. A Anthropic trata esses dados segundo os seus termos comerciais de API.</p>
   <p><strong>O que o gateway guarda.</strong> O gateway não guarda a sua pergunta nem a resposta. Ele conta as respostas de cada instalação anônima do Colophon (3 por dia grátis; o Colophon Plus dá mais) e mantém registros que não contêm perguntas nem respostas.</p>
-  <p><strong>Contra abusos.</strong> Para impedir abusos, o gateway verifica se a solicitação vem de uma cópia autêntica do Colophon (Apple App Attest no iPhone, Google Play Integrity no Android) e usa um identificador de instalação aleatório criado no seu aparelho. Se você assina o Colophon Plus, ele verifica com a Apple ou o Google o comprovante de compra da loja.</p>
+  <p><strong>Contra abusos.</strong> Para impedir abusos, o gateway verifica se a solicitação vem de uma cópia autêntica do Colophon (Apple App Attest no iPhone e no iPad, Google Play Integrity no Android) e usa um identificador de instalação aleatório criado no seu aparelho. Se você assina o Colophon Plus, ele verifica com a Apple ou o Google o comprovante de compra da loja.</p>
   <p><strong>Denunciar uma resposta.</strong> Se você denunciar uma resposta, o Colophon envia à Erek Studio essa pergunta e essa resposta, o motivo que você escolheu e o identificador anônimo de instalação. Essas denúncias são guardadas por 90 dias para serem analisadas e depois excluídas.</p>
-  <p><strong>No seu aparelho.</strong> Suas conversas são salvas apenas no seu aparelho. Elas ficam fora dos arquivos de backup e das exportações do Colophon.</p>
-  <p><strong>Conteúdo relacionado à fé.</strong> Suas perguntas podem revelar a sua fé. O Colophon as trata para o Guia bíblico com base no seu consentimento explícito (na UE, RGPD art. 9(2)(a)), que você dá no app e pode retirar a qualquer momento.</p>
+  <p><strong>No seu aparelho.</strong> Suas conversas são salvas apenas no seu aparelho. Elas ficam fora dos arquivos de backup e das exportações do Colophon. O backup do seu aparelho (iCloud no iPhone e no iPad, o backup do Android na sua conta Google), se estiver ativado, pode incluí-las.</p>
+  <p><strong>Conteúdo relacionado à fé.</strong> Suas perguntas podem revelar a sua fé. O Colophon as trata para o Guia bíblico com base no seu consentimento explícito (RGPD art. 9(2)(a); LGPD art. 11, I), que você dá no app e pode retirar a qualquer momento.</p>
 
   <h2>Fellowship (opcional)</h2>
   <p>O Fellowship é uma comunidade opcional dentro do Colophon: um Mural de oração, onde os
@@ -310,11 +310,13 @@
   saúde que você escolhe compartilhar são tratados apenas com o seu consentimento explícito
   (RGPD art. 9(2)(a); LGPD art. 11, I), que você pode retirar.</p>
   <p><strong>Para onde vão.</strong> A Cloudflare, a Apple, o Google e a Anthropic são empresas
-  dos Estados Unidos. Para a verificação por IA, seu texto vai para a Anthropic, nos Estados
-  Unidos, com base no consentimento explícito que você dá ao entrar,
-  que menciona essa transferência (RGPD art. 49(1)(a); LGPD art. 33, VIII). Os Estados Unidos
+  dos Estados Unidos. Para a verificação por IA do Fellowship, seu texto vai para a Anthropic, nos Estados
+  Unidos, com base no consentimento explícito que você dá ao entrar, que menciona essa
+  transferência. Para o Guia bíblico, suas perguntas vão para a Anthropic, nos Estados Unidos,
+  com base no consentimento explícito que você dá antes da sua primeira pergunta, que também
+  menciona essa transferência (RGPD art. 49(1)(a); LGPD art. 33, VIII). Os Estados Unidos
   podem não proteger dados pessoais como a lei do seu país. Se você não aceita isso, não marque
-  a caixa, ou retire seu consentimento depois. A hospedagem, o login, as compras e as
+  a caixa no Fellowship nem toque em “Concordo” no Guia bíblico, ou retire seu consentimento depois. A hospedagem, o login, as compras e as
   notificações se apoiam nas garantias que esses provedores oferecem nos próprios termos.</p>
 
   <h2>Alterações</h2>
