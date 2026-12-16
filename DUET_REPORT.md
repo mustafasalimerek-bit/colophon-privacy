@@ -1,3 +1,29 @@
+# 026, Part A: what the gateway keeps against abuse
+
+Branch `duet/colophon-1-8-legal`, continued from 624d5e2. Nothing pushed to `main`; no PR, merge, tag, release or workflow; nothing under `.github/`.
+
+## Changed files
+
+| File | Change |
+|---|---|
+| `index.html` | Bible Guide, "Against abuse": after the sentence about the random installation identifier, the owner's sentence on what the gateway keeps (the identifier with a one-way value derived from the App Attest or Play Integrity check, and the day and month answer counts; none hold a question or an answer). |
+| `es/index.html` | The same, in Spanish ("pasarela", tú). |
+| `pt/index.html` | The same, in Brazilian Portuguese (você). |
+| `fr/index.html` | The same, in French ("passerelle", vous). |
+| `de/index.html` | The same, in German (du). |
+| `it/index.html` | The same, in Italian (tu). |
+| `DUET_REPORT.md` | This report; the 020 report follows unchanged. |
+
+Not changed, as the owner said: the Word of the Day widget paragraph ("Without Pro it receives only the headword …" is true again, because Part B moves the Greek or Hebrew word back behind Pro), the setup-steps paragraph and the "names that transfer too" wording.
+
+Checks: each page's tags balance (a script parse of all six pages), and the new sentences sit inside the existing `<p>` of "Against abuse".
+
+## Open questions
+
+None.
+
+---
+
 # 020, Part A: Colophon 1.8 legal pages, owner's answers to 021
 
 Branch: `duet/colophon-1-8-legal`, continued from d718fce (task 021). The 021
